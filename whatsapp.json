@@ -1,0 +1,70 @@
+[
+  {
+    "remarks": "WhatsApp через прокси",
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:whatsapp",
+      "domain:whatsapp.com",
+      "domain:whatsapp.net",
+      "domain:wa.me",
+      "domain:whatsapp-cdn-shv-01-ams2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-ams3.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-ash4.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-ash5.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-atl1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-bru2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-cai1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-cdg2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-dfw1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-frt3.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-gru1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-hkg2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-iad3.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-kut2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-lax1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-lga1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-lhr3.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-mad1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-mia1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-nrt1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-ort2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-sea1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-sin1.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-sjc2.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-sjc3.fbcdn.net",
+      "domain:whatsapp-cdn-shv-01-vie1.fbcdn.net",
+      "domain:fbcdn.net",
+      "domain:facebook.com",
+      "domain:facebook.net"
+    ]
+  },
+  {
+    "remarks": "Обход локальных IP",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ]
+  },
+  {
+    "remarks": "Обход локальных доменов",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ]
+  },
+  {
+    "remarks": "Обход китайских IP",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:cn"
+    ]
+  },
+  {
+    "remarks": "Обход китайских доменов",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:cn"
+    ]
+  }
+]
+
