@@ -1,0 +1,47 @@
+[
+  {
+    "remarks": "только/only YouTube",
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:youtube",
+      "domain:youtube.com",
+      "domain:youtu.be",
+      "domain:ytimg.com",
+      "domain:googlevideo.com",
+      "domain:googleapis.com",
+      "domain:ggpht.com",
+      "domain:gstatic.com",
+      "domain:google.com",
+      "domain:googleusercontent.com"
+    ]
+  },
+  {
+    "remarks": "Обход локальных IP",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ]
+  },
+  {
+    "remarks": "Обход локальных доменов",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ]
+  },
+  {
+    "remarks": "Обход китайских IP",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:cn"
+    ]
+  },
+  {
+    "remarks": "Обход китайских доменов",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:cn"
+    ]
+  }
+]
+
