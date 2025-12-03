@@ -1,0 +1,50 @@
+[
+  {
+    "remarks": "Instagram через прокси",
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:instagram",
+      "domain:instagram.com",
+      "domain:cdninstagram.com",
+      "domain:fbcdn.net",
+      "domain:facebook.com",
+      "domain:fb.com",
+      "domain:facebook.net",
+      "domain:fbstatic.com",
+      "domain:fbcdn.com",
+      "domain:instagramstatic-a.akamaihd.net",
+      "domain:instagramstatic-a.akamaihd.net",
+      "domain:akamaihd.net",
+      "domain:akamaized.net"
+    ]
+  },
+  {
+    "remarks": "Обход локальных IP",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ]
+  },
+  {
+    "remarks": "Обход локальных доменов",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ]
+  },
+  {
+    "remarks": "Обход китайских IP",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:cn"
+    ]
+  },
+  {
+    "remarks": "Обход китайских доменов",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:cn"
+    ]
+  }
+]
+
